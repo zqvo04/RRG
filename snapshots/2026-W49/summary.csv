@@ -1,0 +1,12 @@
+ticker,name,quadrant,ratio,momentum,heading_degrees,velocity
+XLB,Materials,weakening,104.442,99.9299,291.4,0.3718
+XLC,Communication Services,leading,102.6239,102.9018,270.78,7.9701
+XLY,Consumer Discretionary,weakening,105.1901,99.3156,258.83,4.6502
+XLP,Consumer Staples,weakening,106.2086,98.3636,250.36,3.4065
+XLE,Energy,leading,101.2239,102.2533,80.81,11.4286
+XLF,Financials,weakening,102.2296,97.098,250.24,4.8446
+XLV,Health Care,weakening,105.8671,96.5118,256.22,1.3859
+XLI,Industrials,leading,103.5023,105.0612,44.01,3.5187
+XLK,Information Technology,improving,95.2295,102.7423,78.7,5.9736
+XLRE,Real Estate,weakening,104.0936,98.79,267.65,3.9329
+XLU,Utilities,leading,104.9485,100.4575,324.6,0.9593
