@@ -2,8 +2,8 @@ name: Weekly RRG snapshot
 
 on:
   schedule:
-    # GitHub cron is UTC: Saturday 09:17 UTC = Saturday 18:17 KST.
-    # This is after the US Friday regular close in both ET daylight/standard time.
+    # GitHub cron is UTC: Saturday 01:17 UTC = Saturday 10:17 KST (backup trigger; cron-job.org is primary).
+    # This is after the US Friday regular close (20:00/21:00 UTC) in both EDT/EST.
     - cron: "17 1 * * 6"
   workflow_dispatch:
     inputs:
@@ -11,8 +11,13 @@ on:
         description: "Why this snapshot is being run"
         required: false
         default: "Manual refresh"
+      force:
+        description: "Run even if a snapshot already succeeded within the last 5 days"
+        type: boolean
+        default: false
 
 permissions:
+  actions: read
   contents: write
   pages: write
   id-token: write
@@ -22,7 +27,38 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  guard:
+    # Duplicate-run guard: external triggers (cron-job.org) and the GitHub
+    # schedule backup may both fire in the same week. The workflow-level
+    # concurrency group serializes them, so this check sees the earlier result.
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force }}
+        run: |
+          set -euo pipefail
+          if [ "$FORCE" = "true" ]; then
+            echo "force=true: skipping duplicate check"
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          SINCE="$(date -u -d '5 days ago' +%Y-%m-%dT%H:%M:%SZ)"
+          RECENT="$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/weekly-snapshot.yml/runs?status=success&per_page=20" \
+            --jq "[.workflow_runs[] | select(.id != ${GITHUB_RUN_ID}) | select(.created_at >= \"${SINCE}\")] | first | .html_url // empty")"
+          if [ -n "$RECENT" ]; then
+            echo "Snapshot already succeeded within the last 5 days: ${RECENT}"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
   snapshot-and-deploy:
+    needs: guard
+    if: needs.guard.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     environment:
