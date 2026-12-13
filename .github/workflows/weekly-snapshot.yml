@@ -4,7 +4,7 @@ on:
   schedule:
     # GitHub cron is UTC: Saturday 09:17 UTC = Saturday 18:17 KST.
     # This is after the US Friday regular close in both ET daylight/standard time.
-    - cron: "17 9 * * 6"
+    - cron: "17 1 * * 6"
   workflow_dispatch:
     inputs:
       reason:
