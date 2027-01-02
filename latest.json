@@ -1,8 +1,8 @@
 {
-  "snapshot_id": "2026-W52",
+  "snapshot_id": "2026-W53",
   "status": "verified",
-  "as_of_week": "2026-12-25",
-  "generated_at": "2026-12-26T01:20:10.285508+00:00",
+  "as_of_week": "2027-01-01",
+  "generated_at": "2027-01-02T01:19:55.475495+00:00",
   "universe_id": "us_sector_spdr_v1",
   "benchmark": "SPY",
   "frequency": "weekly",
@@ -16,17 +16,12 @@
     {
       "ticker": "XLB",
       "name": "Materials",
-      "ratio": 98.0881,
-      "momentum": 94.0386,
+      "ratio": 98.9129,
+      "momentum": 94.7061,
       "quadrant": "lagging",
-      "heading_degrees": 333.58,
-      "velocity": 1.0319,
+      "heading_degrees": 38.98,
+      "velocity": 1.0611,
       "trail": [
-        {
-          "week": "2026-06-26",
-          "ratio": 100.5359,
-          "momentum": 105.591
-        },
         {
           "week": "2026-07-03",
           "ratio": 99.3018,
@@ -60,7 +55,7 @@
         {
           "week": "2026-08-14",
           "ratio": 98.1524,
-          "momentum": 100.5355
+          "momentum": 100.5356
         },
         {
           "week": "2026-08-21",
@@ -75,7 +70,7 @@
         {
           "week": "2026-09-04",
           "ratio": 98.7483,
-          "momentum": 99.9079
+          "momentum": 99.908
         },
         {
           "week": "2026-09-11",
@@ -156,23 +151,23 @@
           "week": "2026-12-25",
           "ratio": 98.0881,
           "momentum": 94.0386
+        },
+        {
+          "week": "2027-01-01",
+          "ratio": 98.9129,
+          "momentum": 94.7061
         }
       ]
     },
     {
       "ticker": "XLC",
       "name": "Communication Services",
-      "ratio": 106.6757,
-      "momentum": 104.0576,
+      "ratio": 104.5552,
+      "momentum": 101.8819,
       "quadrant": "leading",
-      "heading_degrees": 337.35,
-      "velocity": 1.0745,
+      "heading_degrees": 225.74,
+      "velocity": 3.0381,
       "trail": [
-        {
-          "week": "2026-06-26",
-          "ratio": 93.588,
-          "momentum": 99.2222
-        },
         {
           "week": "2026-07-03",
           "ratio": 95.2957,
@@ -302,23 +297,23 @@
           "week": "2026-12-25",
           "ratio": 106.6757,
           "momentum": 104.0576
+        },
+        {
+          "week": "2027-01-01",
+          "ratio": 104.5552,
+          "momentum": 101.8819
         }
       ]
     },
     {
       "ticker": "XLY",
       "name": "Consumer Discretionary",
-      "ratio": 101.3601,
-      "momentum": 95.541,
+      "ratio": 101.5533,
+      "momentum": 96.5427,
       "quadrant": "weakening",
-      "heading_degrees": 223.85,
-      "velocity": 0.8643,
+      "heading_degrees": 79.08,
+      "velocity": 1.0202,
       "trail": [
-        {
-          "week": "2026-06-26",
-          "ratio": 97.4795,
-          "momentum": 100.3549
-        },
         {
           "week": "2026-07-03",
           "ratio": 98.0281,
@@ -332,7 +327,7 @@
         {
           "week": "2026-07-17",
           "ratio": 97.6416,
-          "momentum": 100.7868
+          "momentum": 100.7867
         },
         {
           "week": "2026-07-24",
@@ -448,23 +443,23 @@
           "week": "2026-12-25",
           "ratio": 101.3601,
           "momentum": 95.541
+        },
+        {
+          "week": "2027-01-01",
+          "ratio": 101.5533,
+          "momentum": 96.5427
         }
       ]
     },
     {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "ratio": 100.0968,
-      "momentum": 93.2405,
+      "ratio": 100.9617,
+      "momentum": 95.0598,
       "quadrant": "weakening",
-      "heading_degrees": 106.36,
-      "velocity": 3.197,
+      "heading_degrees": 64.57,
+      "velocity": 2.0144,
       "trail": [
-        {
-          "week": "2026-06-26",
-          "ratio": 100.6375,
-          "momentum": 107.7794
-        },
         {
           "week": "2026-07-03",
           "ratio": 98.9951,
@@ -508,7 +503,7 @@
         {
           "week": "2026-08-28",
           "ratio": 98.3307,
-          "momentum": 98.8744
+          "momentum": 98.8743
         },
         {
           "week": "2026-09-04",
@@ -594,23 +589,23 @@
           "week": "2026-12-25",
           "ratio": 100.0968,
           "momentum": 93.2405
+        },
+        {
+          "week": "2027-01-01",
+          "ratio": 100.9617,
+          "momentum": 95.0598
         }
       ]
     },
     {
       "ticker": "XLE",
       "name": "Energy",
-      "ratio": 99.458,
-      "momentum": 100.0597,
-      "quadrant": "improving",
-      "heading_degrees": 67.82,
-      "velocity": 6.0419,
+      "ratio": 102.4351,
+      "momentum": 101.1966,
+      "quadrant": "leading",
+      "heading_degrees": 20.9,
+      "velocity": 3.1868,
       "trail": [
-        {
-          "week": "2026-06-26",
-          "ratio": 95.5904,
-          "momentum": 102.442
-        },
         {
           "week": "2026-07-03",
           "ratio": 93.4899,
@@ -634,7 +629,7 @@
         {
           "week": "2026-07-31",
           "ratio": 103.215,
-          "momentum": 110.4023
+          "momentum": 110.4024
         },
         {
           "week": "2026-08-07",
@@ -653,7 +648,7 @@
         },
         {
           "week": "2026-08-28",
-          "ratio": 103.7014,
+          "ratio": 103.7013,
           "momentum": 100.4712
         },
         {
@@ -740,23 +735,23 @@
           "week": "2026-12-25",
           "ratio": 99.458,
           "momentum": 100.0597
+        },
+        {
+          "week": "2027-01-01",
+          "ratio": 102.4351,
+          "momentum": 101.1966
         }
       ]
     },
     {
       "ticker": "XLF",
       "name": "Financials",
-      "ratio": 99.9297,
-      "momentum": 96.2091,
-      "quadrant": "lagging",
-      "heading_degrees": 69.65,
-      "velocity": 2.2671,
+      "ratio": 100.0565,
+      "momentum": 97.8744,
+      "quadrant": "weakening",
+      "heading_degrees": 85.65,
+      "velocity": 1.6701,
       "trail": [
-        {
-          "week": "2026-06-26",
-          "ratio": 101.9926,
-          "momentum": 107.8571
-        },
         {
           "week": "2026-07-03",
           "ratio": 103.1127,
@@ -775,7 +770,7 @@
         {
           "week": "2026-07-24",
           "ratio": 103.6679,
-          "momentum": 101.6426
+          "momentum": 101.6425
         },
         {
           "week": "2026-07-31",
@@ -886,23 +881,23 @@
           "week": "2026-12-25",
           "ratio": 99.9297,
           "momentum": 96.2091
+        },
+        {
+          "week": "2027-01-01",
+          "ratio": 100.0565,
+          "momentum": 97.8744
         }
       ]
     },
     {
       "ticker": "XLV",
       "name": "Health Care",
-      "ratio": 100.9359,
-      "momentum": 95.0458,
+      "ratio": 101.9198,
+      "momentum": 96.2714,
       "quadrant": "weakening",
-      "heading_degrees": 81.74,
-      "velocity": 2.8637,
+      "heading_degrees": 51.24,
+      "velocity": 1.5717,
       "trail": [
-        {
-          "week": "2026-06-26",
-          "ratio": 105.6164,
-          "momentum": 111.1988
-        },
         {
           "week": "2026-07-03",
           "ratio": 104.736,
@@ -950,7 +945,7 @@
         },
         {
           "week": "2026-09-04",
-          "ratio": 102.3231,
+          "ratio": 102.323,
           "momentum": 101.9053
         },
         {
@@ -1032,23 +1027,23 @@
           "week": "2026-12-25",
           "ratio": 100.9359,
           "momentum": 95.0458
+        },
+        {
+          "week": "2027-01-01",
+          "ratio": 101.9198,
+          "momentum": 96.2714
         }
       ]
     },
     {
       "ticker": "XLI",
       "name": "Industrials",
-      "ratio": 100.736,
-      "momentum": 99.7668,
+      "ratio": 100.4145,
+      "momentum": 97.0167,
       "quadrant": "weakening",
-      "heading_degrees": 39.1,
-      "velocity": 0.8367,
+      "heading_degrees": 263.33,
+      "velocity": 2.7688,
       "trail": [
-        {
-          "week": "2026-06-26",
-          "ratio": 103.4556,
-          "momentum": 108.0038
-        },
         {
           "week": "2026-07-03",
           "ratio": 102.3707,
@@ -1178,23 +1173,23 @@
           "week": "2026-12-25",
           "ratio": 100.736,
           "momentum": 99.7668
+        },
+        {
+          "week": "2027-01-01",
+          "ratio": 100.4145,
+          "momentum": 97.0167
         }
       ]
     },
     {
       "ticker": "XLK",
       "name": "Information Technology",
-      "ratio": 98.337,
-      "momentum": 104.5477,
+      "ratio": 98.1765,
+      "momentum": 103.0947,
       "quadrant": "improving",
-      "heading_degrees": 250.25,
-      "velocity": 5.1208,
+      "heading_degrees": 263.7,
+      "velocity": 1.4618,
       "trail": [
-        {
-          "week": "2026-06-26",
-          "ratio": 104.4624,
-          "momentum": 93.9685
-        },
         {
           "week": "2026-07-03",
           "ratio": 101.6703,
@@ -1324,23 +1319,23 @@
           "week": "2026-12-25",
           "ratio": 98.337,
           "momentum": 104.5477
+        },
+        {
+          "week": "2027-01-01",
+          "ratio": 98.1765,
+          "momentum": 103.0947
         }
       ]
     },
     {
       "ticker": "XLRE",
       "name": "Real Estate",
-      "ratio": 103.1345,
-      "momentum": 98.9257,
+      "ratio": 101.7929,
+      "momentum": 97.7898,
       "quadrant": "weakening",
-      "heading_degrees": 76.95,
-      "velocity": 2.9046,
+      "heading_degrees": 220.25,
+      "velocity": 1.7579,
       "trail": [
-        {
-          "week": "2026-06-26",
-          "ratio": 102.7839,
-          "momentum": 107.3459
-        },
         {
           "week": "2026-07-03",
           "ratio": 99.4505,
@@ -1349,7 +1344,7 @@
         {
           "week": "2026-07-10",
           "ratio": 97.9408,
-          "momentum": 97.3386
+          "momentum": 97.3385
         },
         {
           "week": "2026-07-17",
@@ -1368,7 +1363,7 @@
         },
         {
           "week": "2026-08-07",
-          "ratio": 96.674,
+          "ratio": 96.6741,
           "momentum": 98.7066
         },
         {
@@ -1403,7 +1398,7 @@
         },
         {
           "week": "2026-09-25",
-          "ratio": 93.8227,
+          "ratio": 93.8228,
           "momentum": 96.5248
         },
         {
@@ -1470,23 +1465,23 @@
           "week": "2026-12-25",
           "ratio": 103.1345,
           "momentum": 98.9257
+        },
+        {
+          "week": "2027-01-01",
+          "ratio": 101.7929,
+          "momentum": 97.7898
         }
       ]
     },
     {
       "ticker": "XLU",
       "name": "Utilities",
-      "ratio": 101.3808,
-      "momentum": 97.3257,
+      "ratio": 101.0246,
+      "momentum": 96.2611,
       "quadrant": "weakening",
-      "heading_degrees": 82.9,
-      "velocity": 4.0504,
+      "heading_degrees": 251.5,
+      "velocity": 1.1226,
       "trail": [
-        {
-          "week": "2026-06-26",
-          "ratio": 101.9037,
-          "momentum": 110.3049
-        },
         {
           "week": "2026-07-03",
           "ratio": 98.964,
@@ -1616,6 +1611,11 @@
           "week": "2026-12-25",
           "ratio": 101.3808,
           "momentum": 97.3257
+        },
+        {
+          "week": "2027-01-01",
+          "ratio": 101.0246,
+          "momentum": 96.2611
         }
       ]
     }
@@ -1634,7 +1634,7 @@
       },
       "history_length": {
         "passed": true,
-        "observed": 444,
+        "observed": 445,
         "expected": 52,
         "message": "Every series has the minimum completed-week history."
       },
@@ -1653,10 +1653,10 @@
       "date_alignment": {
         "passed": true,
         "observed": [
-          "2026-12-25"
+          "2027-01-01"
         ],
         "expected": [
-          "2026-12-25"
+          "2027-01-01"
         ],
         "message": "All sectors align to the expected completed Friday."
       }
@@ -1664,252 +1664,210 @@
   },
   "events": [
     {
-      "event_id": "quadrant-change:XLE:2026-12-25",
+      "event_id": "quadrant-change:XLE:2027-01-01",
       "kind": "quadrant_change",
       "severity": "high",
       "ticker": "XLE",
-      "message": "XLE moved from lagging to improving.",
+      "message": "XLE moved from improving to leading.",
       "previous": {
-        "snapshot_id": "2026-W51",
-        "quadrant": "lagging",
-        "ratio": 97.1768,
-        "momentum": 94.4649
-      },
-      "current": {
+        "snapshot_id": "2026-W52",
         "quadrant": "improving",
         "ratio": 99.458,
         "momentum": 100.0597
+      },
+      "current": {
+        "quadrant": "leading",
+        "ratio": 102.4351,
+        "momentum": 101.1966
       }
     },
     {
-      "event_id": "quadrant-change:XLK:2026-12-25",
+      "event_id": "quadrant-change:XLF:2027-01-01",
       "kind": "quadrant_change",
       "severity": "high",
-      "ticker": "XLK",
-      "message": "XLK moved from leading to improving.",
+      "ticker": "XLF",
+      "message": "XLF moved from lagging to weakening.",
       "previous": {
-        "snapshot_id": "2026-W51",
-        "quadrant": "leading",
-        "ratio": 100.0675,
-        "momentum": 109.3673
+        "snapshot_id": "2026-W52",
+        "quadrant": "lagging",
+        "ratio": 99.9297,
+        "momentum": 96.2091
       },
       "current": {
-        "quadrant": "improving",
-        "ratio": 98.337,
-        "momentum": 104.5477
+        "quadrant": "weakening",
+        "ratio": 100.0565,
+        "momentum": 97.8744
       }
     },
     {
-      "event_id": "boundary-approach:XLE:2026-12-25",
-      "kind": "boundary_approach",
+      "event_id": "strong-move:XLC:2027-01-01",
+      "kind": "strong_move",
       "severity": "medium",
-      "ticker": "XLE",
-      "message": "XLE is within 1.0 points of the 100 baseline on ratio, momentum.",
+      "ticker": "XLC",
+      "message": "XLC is one of this week's strongest RRG movers.",
       "previous": {
-        "snapshot_id": "2026-W51",
-        "ratio": 97.1768,
-        "momentum": 94.4649
+        "snapshot_id": "2026-W52",
+        "ratio": 106.6757,
+        "momentum": 104.0576
       },
       "current": {
-        "ratio": 99.458,
-        "momentum": 100.0597,
-        "axes": [
-          "ratio",
-          "momentum"
-        ],
-        "distance": 0.059700000000006526
+        "ratio": 104.5552,
+        "momentum": 101.8819,
+        "heading_degrees": 225.74,
+        "velocity": 3.0381
       }
     },
     {
-      "event_id": "strong-move:XLE:2026-12-25",
+      "event_id": "strong-move:XLE:2027-01-01",
       "kind": "strong_move",
       "severity": "medium",
       "ticker": "XLE",
       "message": "XLE is one of this week's strongest RRG movers.",
       "previous": {
-        "snapshot_id": "2026-W51",
-        "ratio": 97.1768,
-        "momentum": 94.4649
+        "snapshot_id": "2026-W52",
+        "ratio": 99.458,
+        "momentum": 100.0597
       },
       "current": {
-        "ratio": 99.458,
-        "momentum": 100.0597,
-        "heading_degrees": 67.82,
-        "velocity": 6.0419
+        "ratio": 102.4351,
+        "momentum": 101.1966,
+        "heading_degrees": 20.9,
+        "velocity": 3.1868
       }
     },
     {
-      "event_id": "boundary-approach:XLF:2026-12-25",
+      "event_id": "boundary-approach:XLF:2027-01-01",
       "kind": "boundary_approach",
       "severity": "medium",
       "ticker": "XLF",
       "message": "XLF is within 1.0 points of the 100 baseline on ratio.",
       "previous": {
-        "snapshot_id": "2026-W51",
-        "ratio": 99.1413,
-        "momentum": 94.0835
+        "snapshot_id": "2026-W52",
+        "ratio": 99.9297,
+        "momentum": 96.2091
       },
       "current": {
-        "ratio": 99.9297,
-        "momentum": 96.2091,
+        "ratio": 100.0565,
+        "momentum": 97.8744,
         "axes": [
           "ratio"
         ],
-        "distance": 0.07030000000000314
+        "distance": 0.05649999999999977
       }
     },
     {
-      "event_id": "boundary-approach:XLI:2026-12-25",
+      "event_id": "boundary-approach:XLI:2027-01-01",
       "kind": "boundary_approach",
       "severity": "medium",
       "ticker": "XLI",
-      "message": "XLI is within 1.0 points of the 100 baseline on ratio, momentum.",
+      "message": "XLI is within 1.0 points of the 100 baseline on ratio.",
       "previous": {
-        "snapshot_id": "2026-W51",
-        "ratio": 100.0867,
-        "momentum": 99.2392
+        "snapshot_id": "2026-W52",
+        "ratio": 100.736,
+        "momentum": 99.7668
       },
       "current": {
-        "ratio": 100.736,
-        "momentum": 99.7668,
+        "ratio": 100.4145,
+        "momentum": 97.0167,
         "axes": [
-          "ratio",
-          "momentum"
+          "ratio"
         ],
-        "distance": 0.23319999999999652
+        "distance": 0.41450000000000387
       }
     },
     {
-      "event_id": "strong-move:XLK:2026-12-25",
+      "event_id": "strong-move:XLI:2027-01-01",
       "kind": "strong_move",
       "severity": "medium",
-      "ticker": "XLK",
-      "message": "XLK is one of this week's strongest RRG movers.",
+      "ticker": "XLI",
+      "message": "XLI is one of this week's strongest RRG movers.",
       "previous": {
-        "snapshot_id": "2026-W51",
-        "ratio": 100.0675,
-        "momentum": 109.3673
+        "snapshot_id": "2026-W52",
+        "ratio": 100.736,
+        "momentum": 99.7668
       },
       "current": {
-        "ratio": 98.337,
-        "momentum": 104.5477,
-        "heading_degrees": 250.25,
-        "velocity": 5.1208
+        "ratio": 100.4145,
+        "momentum": 97.0167,
+        "heading_degrees": 263.33,
+        "velocity": 2.7688
       }
     },
     {
-      "event_id": "boundary-approach:XLP:2026-12-25",
+      "event_id": "boundary-approach:XLP:2027-01-01",
       "kind": "boundary_approach",
       "severity": "medium",
       "ticker": "XLP",
       "message": "XLP is within 1.0 points of the 100 baseline on ratio.",
       "previous": {
-        "snapshot_id": "2026-W51",
-        "ratio": 100.9974,
-        "momentum": 90.1729
-      },
-      "current": {
+        "snapshot_id": "2026-W52",
         "ratio": 100.0968,
-        "momentum": 93.2405,
+        "momentum": 93.2405
+      },
+      "current": {
+        "ratio": 100.9617,
+        "momentum": 95.0598,
         "axes": [
           "ratio"
         ],
-        "distance": 0.09680000000000177
-      }
-    },
-    {
-      "event_id": "strong-move:XLU:2026-12-25",
-      "kind": "strong_move",
-      "severity": "medium",
-      "ticker": "XLU",
-      "message": "XLU is one of this week's strongest RRG movers.",
-      "previous": {
-        "snapshot_id": "2026-W51",
-        "ratio": 100.88,
-        "momentum": 93.3063
-      },
-      "current": {
-        "ratio": 101.3808,
-        "momentum": 97.3257,
-        "heading_degrees": 82.9,
-        "velocity": 4.0504
-      }
-    },
-    {
-      "event_id": "boundary-approach:XLV:2026-12-25",
-      "kind": "boundary_approach",
-      "severity": "medium",
-      "ticker": "XLV",
-      "message": "XLV is within 1.0 points of the 100 baseline on ratio.",
-      "previous": {
-        "snapshot_id": "2026-W51",
-        "ratio": 100.5247,
-        "momentum": 92.2118
-      },
-      "current": {
-        "ratio": 100.9359,
-        "momentum": 95.0458,
-        "axes": [
-          "ratio"
-        ],
-        "distance": 0.9359000000000037
+        "distance": 0.9616999999999933
       }
     }
   ],
-  "previous_snapshot_id": "2026-W51",
+  "previous_snapshot_id": "2026-W52",
   "provenance": {
     "providers": [
       "alpha_vantage"
     ],
-    "source_latest_at": "2026-12-26T01:20:10.245633+00:00",
+    "source_latest_at": "2027-01-02T01:19:55.448507+00:00",
     "series": {
       "SPY": {
-        "observations": 1416,
-        "latest_week": "2026-12-25"
+        "observations": 1417,
+        "latest_week": "2027-01-01"
       },
       "XLB": {
-        "observations": 1416,
-        "latest_week": "2026-12-25"
+        "observations": 1417,
+        "latest_week": "2027-01-01"
       },
       "XLC": {
-        "observations": 444,
-        "latest_week": "2026-12-25"
+        "observations": 445,
+        "latest_week": "2027-01-01"
       },
       "XLE": {
-        "observations": 1416,
-        "latest_week": "2026-12-25"
+        "observations": 1417,
+        "latest_week": "2027-01-01"
       },
       "XLF": {
-        "observations": 1416,
-        "latest_week": "2026-12-25"
+        "observations": 1417,
+        "latest_week": "2027-01-01"
       },
       "XLI": {
-        "observations": 1416,
-        "latest_week": "2026-12-25"
+        "observations": 1417,
+        "latest_week": "2027-01-01"
       },
       "XLK": {
-        "observations": 1416,
-        "latest_week": "2026-12-25"
+        "observations": 1417,
+        "latest_week": "2027-01-01"
       },
       "XLP": {
-        "observations": 1416,
-        "latest_week": "2026-12-25"
+        "observations": 1417,
+        "latest_week": "2027-01-01"
       },
       "XLRE": {
-        "observations": 585,
-        "latest_week": "2026-12-25"
+        "observations": 586,
+        "latest_week": "2027-01-01"
       },
       "XLU": {
-        "observations": 1416,
-        "latest_week": "2026-12-25"
+        "observations": 1417,
+        "latest_week": "2027-01-01"
       },
       "XLV": {
-        "observations": 1416,
-        "latest_week": "2026-12-25"
+        "observations": 1417,
+        "latest_week": "2027-01-01"
       },
       "XLY": {
-        "observations": 1416,
-        "latest_week": "2026-12-25"
+        "observations": 1417,
+        "latest_week": "2027-01-01"
       }
     }
   }
